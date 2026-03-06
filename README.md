@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+I'm currently working at [Lawo Lab Dev](https://lawo-lab.com) on [VIMMS](https://www.vimms.io/)'s infrastructure
+
 <!--
 **lukz0/lukz0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
